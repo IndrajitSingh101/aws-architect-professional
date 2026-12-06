@@ -1,0 +1,4 @@
+aws_region             = "us-east-1"
+name_prefix            = "sap-lab"
+allowed_cidr           = "127.0.0.1/32"
+enable_test_instances  = true

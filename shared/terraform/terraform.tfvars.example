@@ -1,0 +1,7 @@
+aws_region           = "us-east-1"
+aws_secondary_region = "us-west-2"
+name_prefix          = "sap-lab"
+
+# Restrict SSH / admin access to your IP (CIDR). Never use 0.0.0.0/0 for SSH in real work.
+# Find your IP: curl -s https://checkip.amazonaws.com
+allowed_cidr = "YOUR.PUBLIC.IP.HERE/32"
